@@ -22,7 +22,7 @@ export default {
     typescript(),
     isDev && serve({
       port: 3000,  // 更改端口为3000
-      contentBase: ['.'],
+      contentBase: ['examples'],
       openPage: '/examples/index.html'
     }),
     isDev && livereload({
