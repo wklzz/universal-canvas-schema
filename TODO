@@ -1,0 +1,5 @@
+已经完成的后面标记[done],未完成的标记[TODO]
+1. [done] 创建本地服务器，npm run dev 执行运行，直接访问examples/index.html，展示示例内容。
+2. [done] 安装语法检查插件，并根据语法提示进行代码检查。
+3. [done] 去掉npm run serve 和 npm run lint ,使用npm run dev 执行运行，直接访问examples/index.html，展示示例内容，并同步进行eslint检查，执行文件监视，进行热更新。
+4.[TODO] 初十化git仓库，并标记为0.0.1版本。
