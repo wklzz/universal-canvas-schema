@@ -86,6 +86,28 @@ describe('Canvas Schema Validation', () => {
     expect(result.success).toBe(true);
   });
 
+  it('should validate rectangle element with scale properties correctly', () => {
+    const canvasWithScaledRectangle: CanvasSchema = {
+      ...validCanvasData,
+      elements: [
+        {
+          id: 'scaled-rect1',
+          type: 'rectangle',
+          x: 100,
+          y: 100,
+          width: 200,
+          height: 150,
+          scaleX: 1.5,
+          scaleY: 1.2,
+          borderRadius: 10
+        }
+      ]
+    };
+
+    const result = validateCanvas(canvasWithScaledRectangle);
+    expect(result.success).toBe(true);
+  });
+
   it('should validate circle element correctly', () => {
     const canvasWithCircle: CanvasSchema = {
       ...validCanvasData,
@@ -106,6 +128,28 @@ describe('Canvas Schema Validation', () => {
     expect(result.success).toBe(true);
   });
 
+  it('should validate circle element with scale properties correctly', () => {
+    const canvasWithScaledCircle: CanvasSchema = {
+      ...validCanvasData,
+      elements: [
+        {
+          id: 'scaled-circle1',
+          type: 'circle',
+          x: 100,
+          y: 100,
+          width: 100,
+          height: 100,
+          radius: 50,
+          scaleX: 0.8,
+          scaleY: 0.8
+        }
+      ]
+    };
+
+    const result = validateCanvas(canvasWithScaledCircle);
+    expect(result.success).toBe(true);
+  });
+
   it('should validate text element correctly', () => {
     const canvasWithText: CanvasSchema = {
       ...validCanvasData,
@@ -123,6 +167,28 @@ describe('Canvas Schema Validation', () => {
     };
 
     const result = validateCanvas(canvasWithText);
+    expect(result.success).toBe(true);
+  });
+
+  it('should validate text element with scale properties correctly', () => {
+    const canvasWithScaledText: CanvasSchema = {
+      ...validCanvasData,
+      elements: [
+        {
+          id: 'scaled-text1',
+          type: 'text',
+          x: 100,
+          y: 100,
+          width: 200,
+          height: 30,
+          content: 'Hello World',
+          scaleX: 1.2,
+          scaleY: 1.2
+        }
+      ]
+    };
+
+    const result = validateCanvas(canvasWithScaledText);
     expect(result.success).toBe(true);
   });
 

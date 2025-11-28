@@ -20,6 +20,10 @@ export interface BaseElement {
   rotation?: number;
   /** 透明度 */
   opacity?: number;
+  /** x缩放比例 */
+  scaleX?: number;
+  /** y缩放比例 */
+  scaleY?: number;
   /** 是否可见 */
   visible?: boolean;
   /** 锁定状态 */

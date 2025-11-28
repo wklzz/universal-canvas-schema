@@ -85,6 +85,25 @@ describe('Canvas Adapters', () => {
       expect(fabricElement.type).toBe('rect');
     });
 
+    it('should create element with scale properties', () => {
+      const element = {
+        id: 'scaled-test-rect',
+        type: 'rectangle' as const,
+        x: 100,
+        y: 100,
+        width: 200,
+        height: 150,
+        scaleX: 1.5,
+        scaleY: 1.2
+      };
+      
+      const fabricElement = fabricAdapter.createElement(element);
+      expect(fabricElement).toBeDefined();
+      expect(fabricElement.type).toBe('rect');
+      expect(fabricElement.scaleX).toBe(1.5);
+      expect(fabricElement.scaleY).toBe(1.2);
+    });
+
     it('should update element', () => {
       const result = fabricAdapter.updateElement('rect1', { 
         x: 150, 
@@ -139,6 +158,26 @@ describe('Canvas Adapters', () => {
       const skylineElement = skylineAdapter.createElement(element);
       expect(skylineElement).toBeDefined();
       expect(skylineElement.type).toBe('circle');
+    });
+
+    it('should create element with scale properties', () => {
+      const element = {
+        id: 'scaled-test-circle',
+        type: 'circle' as const,
+        x: 100,
+        y: 100,
+        width: 100,
+        height: 100,
+        radius: 50,
+        scaleX: 0.8,
+        scaleY: 0.8
+      };
+      
+      const skylineElement = skylineAdapter.createElement(element);
+      expect(skylineElement).toBeDefined();
+      expect(skylineElement.type).toBe('circle');
+      expect(skylineElement.scaleX).toBe(0.8);
+      expect(skylineElement.scaleY).toBe(0.8);
     });
 
     it('should update element', () => {

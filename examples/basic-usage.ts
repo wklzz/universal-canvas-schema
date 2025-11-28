@@ -37,6 +37,8 @@ const canvasDocument: CanvasSchema = {
       borderRadius: 10,
       rotation: 0,
       opacity: 1,
+      scaleX: 1.5,
+      scaleY: 1.2,
       visible: true,
       locked: false
     },
@@ -52,6 +54,8 @@ const canvasDocument: CanvasSchema = {
       radius: 50,
       rotation: 0,
       opacity: 0.8,
+      scaleX: 0.8,
+      scaleY: 0.8,
       visible: true,
       locked: false
     },
@@ -72,6 +76,8 @@ const canvasDocument: CanvasSchema = {
       textAlign: "center",
       rotation: 0,
       opacity: 1,
+      scaleX: 1.2,
+      scaleY: 1.2,
       visible: true,
       locked: false
     },
@@ -89,6 +95,8 @@ const canvasDocument: CanvasSchema = {
       originalHeight: 300,
       rotation: 0,
       opacity: 1,
+      scaleX: 1.3,
+      scaleY: 1.3,
       visible: true,
       locked: false
     }
@@ -140,7 +148,9 @@ const newElement = {
   x: 300,
   y: 400,
   width: 100,
-  height: 80
+  height: 80,
+  scaleX: 2,
+  scaleY: 1.5
 };
 
 const fabricElement = fabricAdapter.createElement(newElement);

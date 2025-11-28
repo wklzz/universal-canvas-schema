@@ -109,6 +109,8 @@ export class FabricAdapter extends BaseAdapter {
         top: element.y,
         width: element.width,
         height: element.height,
+        scaleX: element.scaleX || 1,
+        scaleY: element.scaleY || 1,
         fill: 'rgba(255, 0, 0, 0.5)',
         stroke: 'red',
         strokeWidth: 1
@@ -120,6 +122,8 @@ export class FabricAdapter extends BaseAdapter {
         left: element.x,
         top: element.y,
         radius: element.radius,
+        scaleX: element.scaleX || 1,
+        scaleY: element.scaleY || 1,
         fill: 'rgba(0, 255, 0, 0.5)',
         stroke: 'green',
         strokeWidth: 1
@@ -132,6 +136,8 @@ export class FabricAdapter extends BaseAdapter {
         top: element.y,
         text: element.content,
         fontSize: element.fontSize || 16,
+        scaleX: element.scaleX || 1,
+        scaleY: element.scaleY || 1,
         fill: element.color || 'black'
       };
       
@@ -156,6 +162,8 @@ export class FabricAdapter extends BaseAdapter {
       height: fabricObject.height || 0,
       rotation: fabricObject.angle || 0,
       opacity: fabricObject.opacity || 1,
+      scaleX: fabricObject.scaleX || 1,
+      scaleY: fabricObject.scaleY || 1,
       visible: fabricObject.visible !== false,
       locked: fabricObject.locked || false
     };

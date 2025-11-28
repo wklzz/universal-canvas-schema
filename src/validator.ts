@@ -29,6 +29,8 @@ const BaseElementSchema = z.object({
   height: z.number(),
   rotation: z.number().optional(),
   opacity: z.number().min(0).max(1).optional(),
+  scaleX: z.number().optional(),
+  scaleY: z.number().optional(),
   visible: z.boolean().optional(),
   locked: z.boolean().optional()
 });

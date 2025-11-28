@@ -111,6 +111,8 @@ export class SkylineAdapter extends BaseAdapter {
         y: element.y,
         width: element.width,
         height: element.height,
+        scaleX: element.scaleX || 1,
+        scaleY: element.scaleY || 1,
         fill: '#ff0000',
         stroke: '#000000',
         strokeWidth: 1
@@ -122,6 +124,8 @@ export class SkylineAdapter extends BaseAdapter {
         x: element.x,
         y: element.y,
         radius: element.radius,
+        scaleX: element.scaleX || 1,
+        scaleY: element.scaleY || 1,
         fill: '#00ff00',
         stroke: '#000000',
         strokeWidth: 1
@@ -134,6 +138,8 @@ export class SkylineAdapter extends BaseAdapter {
         y: element.y,
         content: element.content,
         fontSize: element.fontSize || 16,
+        scaleX: element.scaleX || 1,
+        scaleY: element.scaleY || 1,
         color: element.color || '#000000'
       };
       
@@ -158,6 +164,8 @@ export class SkylineAdapter extends BaseAdapter {
       height: skylineObject.height || 0,
       rotation: skylineObject.rotation || 0,
       opacity: skylineObject.opacity || 1,
+      scaleX: skylineObject.scaleX || 1,
+      scaleY: skylineObject.scaleY || 1,
       visible: skylineObject.visible !== false,
       locked: skylineObject.locked || false
     };
